@@ -302,3 +302,4 @@
 {"ts": "2026-11-27T21:47:15+08:00", "board": 55, "candidates": 101, "added": 1, "updated": 0, "kept": 31, "dropped": 0, "pruned": 0, "by_kind": {"gift": 29, "free": 25, "lottery": 1}, "reject_top3": {"无额度无免费": 14, "免费门槛": 8, "额度不足$10": 7}}
 {"ts": "2026-11-29T03:59:23+08:00", "board": 59, "candidates": 0, "added": 0, "updated": 0, "kept": 59, "dropped": 2, "pruned": 0, "by_kind": {"free": 25, "gift": 33, "lottery": 1}, "reject_top3": {}}
 {"ts": "2026-11-29T04:01:11+08:00", "board": 61, "candidates": 98, "added": 2, "updated": 2, "kept": 52, "dropped": 0, "pruned": 0, "by_kind": {"gift": 34, "free": 26, "lottery": 1}, "reject_top3": {"正文缓存缺失": 59, "无额度无免费": 6, "免费门槛": 4}}
+{"ts": "2026-11-29T15:25:33+08:00", "board": 65, "candidates": 91, "added": 4, "updated": 2, "kept": 53, "dropped": 0, "pruned": 0, "by_kind": {"gift": 38, "free": 26, "lottery": 1}, "reject_top3": {"正文缓存缺失": 51, "无额度无免费": 6, "免费门槛": 4}}
