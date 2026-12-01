@@ -306,3 +306,5 @@
 {"ts": "2026-11-30T04:29:42+08:00", "board": 59, "candidates": 0, "added": 0, "updated": 0, "kept": 59, "dropped": 6, "pruned": 0, "by_kind": {"gift": 35, "free": 23, "lottery": 1}, "reject_top3": {}}
 {"ts": "2026-11-30T04:31:29+08:00", "board": 59, "candidates": 91, "added": 0, "updated": 4, "kept": 52, "dropped": 0, "pruned": 0, "by_kind": {"gift": 35, "free": 23, "lottery": 1}, "reject_top3": {"正文缓存缺失": 54, "免费门槛": 5, "无额度无免费": 4}}
 {"ts": "2026-11-30T16:18:11+08:00", "board": 60, "candidates": 92, "added": 3, "updated": 2, "kept": 52, "dropped": 2, "pruned": 2, "by_kind": {"gift": 36, "free": 23, "lottery": 1}, "reject_top3": {"正文缓存缺失": 54, "无额度无免费": 7, "免费门槛": 4}}
+{"ts": "2026-12-01T09:58:59+08:00", "board": 58, "candidates": 0, "added": 0, "updated": 0, "kept": 58, "dropped": 2, "pruned": 0, "by_kind": {"gift": 35, "free": 22, "lottery": 1}, "reject_top3": {}}
+{"ts": "2026-12-01T10:01:30+08:00", "board": 60, "candidates": 90, "added": 2, "updated": 3, "kept": 54, "dropped": 0, "pruned": 0, "by_kind": {"gift": 35, "free": 24, "lottery": 1}, "reject_top3": {"正文缓存缺失": 46, "免费门槛": 6, "无额度无免费": 5}}
